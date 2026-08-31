@@ -1,0 +1,6 @@
+{
+  "name": "DEVide Spatial OS Builder Primitive & Intent Nexus",
+  "description": "Environment-aware spatial interaction OS primitive featuring OK-sign proximity zoom, tiered haptic feedback, 6-DoF device bearing geometry, steganographic security topology, and fractal quantized perturbation nexus.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
